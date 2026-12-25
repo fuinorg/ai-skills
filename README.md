@@ -10,6 +10,8 @@ Shared rules and skills for AI coding agents, used across the [fuinorg](https://
 | [fuin-bugfixing](.agents/skills/fuin-bugfixing/SKILL.md) | Reproduce, find the cause, fix it small, prove it |
 | [fuin-code](.agents/skills/fuin-code/SKILL.md) | Comments, input, downloads, errors, shell scripts |
 | [fuin-java](.agents/skills/fuin-java/SKILL.md) | Java, Maven, modules, dependencies, releases |
+| [fuin-dart](.agents/skills/fuin-dart/SKILL.md) | Dart, the analyzer, packages, publishing on pub.dev |
+| [fuin-flutter](.agents/skills/fuin-flutter/SKILL.md) | Flutter apps, widgets, their tests, desktop builds |
 | [fuin-github-actions](.agents/skills/fuin-github-actions/SKILL.md) | Pinned actions, permissions, secrets, failed runs |
 | [fuin-testing](.agents/skills/fuin-testing/SKILL.md) | What to test, at which level, and when to trust a test |
 | [fuin-commits](.agents/skills/fuin-commits/SKILL.md) | Commits, messages, changelog, rebasing, pushing |
